@@ -6,6 +6,11 @@ description: "What changed in Librera Reader, the newest first."
 ---
 # Changelog
 
+* The Library shows books while it is being built: found books appear within a second and fill in with titles and covers as they are read, instead of an empty screen until the scan ends
+* Before you allow access to storage, the Library no longer lists books it cannot open, such as ones left from a backup restored after reinstalling
+* Hyphenation uses the 2026 TeX patterns for every language; already opened books are hyphenated again with them
+* Russian breaks off a leading or trailing «не» (Не-сколь-ким, впол-не), so justified lines no longer stretch two words across the whole line
+* Hindi, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu are hyphenated: vowel signs and conjuncts no longer split the words
 * A book opened from another app (browser, mail, file manager) is read from a temporary copy that is deleted on close; the Save button under the top panel keeps it in Download/Librera and the Library, with the reading position. Books already in the Library open as themselves
 * Turn pages like a paper book: in paged mode the page curls under your finger, in single and two-page view, or up and down as a calendar; the new Page effect choice in the page mode menu (none, simple, book page; horizontal or vertical)
 * Faster library processing: books are read in several threads at once and the progress is shown in percent; if the app is closed during processing it continues where it stopped instead of starting again; reading a book while processing runs stays safe
