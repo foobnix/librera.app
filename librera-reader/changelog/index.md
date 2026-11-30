@@ -6,6 +6,7 @@ description: "What changed in Librera Reader, the newest first."
 ---
 # Changelog
 
+* A book opened from another app (browser, mail, file manager) is read from a temporary copy that is deleted on close; the Save button under the top panel keeps it in Download/Librera and the Library, with the reading position. Books already in the Library open as themselves
 * Turn pages like a paper book: in paged mode the page curls under your finger, in single and two-page view, or up and down as a calendar; the new Page effect choice in the page mode menu (none, simple, book page; horizontal or vertical)
 * Faster library processing: books are read in several threads at once and the progress is shown in percent; if the app is closed during processing it continues where it stopped instead of starting again; reading a book while processing runs stays safe
 * New Sync tab: your synced books, sync status and a Sync button

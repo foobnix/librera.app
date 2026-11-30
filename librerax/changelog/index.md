@@ -5,6 +5,7 @@ section: changelog
 ---
 # Changelog
 
+* Open from other apps: books opened from a browser, email or file manager are not added to the Library; Save keeps them, and a book already in the Library opens its own copy
 * TTS: option to hide the MP3 player and the TTS/MP3 switch
 * Reader: vertical Japanese books fill the page with your paddings in paged and scrolled mode
 * Reader: a book whose title is given in several languages shows one title instead of raw code
