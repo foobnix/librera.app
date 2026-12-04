@@ -6,6 +6,16 @@ description: "What changed in Librera Reader, the newest first."
 ---
 # Changelog
 
+* Sync with Nextcloud or any WebDAV server, besides Google Drive: in the Sync settings choose Nextcloud / WebDAV and enter the server address. On Nextcloud leave the password empty to sign in in the browser; the app gets its own app password, which you can revoke in Nextcloud. Books, reading position, bookmarks, tags and settings sync as with Google Drive
+* The F-Droid version can sync too, with Nextcloud or WebDAV, and shows the Sync tab
+* A book left open on two devices follows along: come back to it and it syncs and turns to the place read on the other device. Sync in the book's menu does it at once
+* The Sync tab shows the account and the server it syncs with; tap [Librera] to see the synced folder on the device and on the server
+* Tags set on another device show after a sync, without updating the Library
+* Search in EPUB books with the HTML+JS engine finds a word that is partly in italics or bold, such as "cata*logue*"
+* Recording the book read aloud can save WAV files again: choose MP3 or WAV in the recording window; MP3 stays the default
+* Drawing: widths 1, 2 and 3, each solid or dotted (5 and 8 are gone); dotted rectangles, stars, lines and arrows have solid corners; the line is as thick while you draw it as once it is on the page
+* With the free pen a tap draws a dot, saved in the PDF like any line; a tap with the other drawing tools no longer shows or hides the panels
+* Zooming with two fingers in page-by-page mode no longer shows the top and bottom panels when the fingers are lifted
 * The Library shows books while it is being built: found books appear within a second and fill in with titles and covers as they are read, instead of an empty screen until the scan ends
 * Before you allow access to storage, the Library no longer lists books it cannot open, such as ones left from a backup restored after reinstalling
 * Hyphenation uses the 2026 TeX patterns for every language; already opened books are hyphenated again with them
