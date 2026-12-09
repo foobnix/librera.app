@@ -5,6 +5,9 @@ section: changelog
 ---
 # Changelog
 
+* Android TV: LibreraX installs and appears on the TV home screen; the remote moves through the library and books with a clear focus ring, and OK or Menu shows the reader panels
+* Library: Add folders and Add books side by side on TV and landscape tablets
+* Open with / Send file: the other app can also edit the book when LibreraX may write to it (Android)
 * Open from other apps: books opened from a browser, email or file manager are not added to the Library; Save keeps them, and a book already in the Library opens its own copy
 * TTS: option to hide the MP3 player and the TTS/MP3 switch
 * Reader: vertical Japanese books fill the page with your paddings in paged and scrolled mode
