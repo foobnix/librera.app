@@ -5,6 +5,7 @@ section: changelog
 ---
 # Changelog
 
+* Wi-Fi upload: send books from a computer's browser to the library, browse the library tabs with covers, preview and download books
 * Android TV: LibreraX installs and appears on the TV home screen; the remote moves through the library and books with a clear focus ring, and OK or Menu shows the reader panels
 * Library: Add folders and Add books side by side on TV and landscape tablets
 * Open with / Send file: the other app can also edit the book when LibreraX may write to it (Android)
