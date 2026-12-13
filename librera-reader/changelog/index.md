@@ -6,6 +6,10 @@ description: "What changed in Librera Reader, the newest first."
 ---
 # Changelog
 
+* Bookmarks: a long press on any bookmark or highlight picks it, with a box to tick on every row; tick several and Share sends the quotes at once, each with its page, or Edit changes the one picked; the cross that deletes a row shows only then
+* Bookmarks show the page number before each highlight, as before each bookmark
+* Deleting a highlight from Bookmarks also removes it from the page at once, and changing its colour there shows on the page too
+
 * Sync with Nextcloud or any WebDAV server, besides Google Drive: in the Sync settings choose Nextcloud / WebDAV and enter the server address. On Nextcloud leave the password empty to sign in in the browser; the app gets its own app password, which you can revoke in Nextcloud. Books, reading position, bookmarks, tags and settings sync as with Google Drive
 * The F-Droid version can sync too, with Nextcloud or WebDAV, and shows the Sync tab
 * A book left open on two devices follows along: come back to it and it syncs and turns to the place read on the other device. Sync in the book's menu does it at once
