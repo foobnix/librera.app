@@ -5,6 +5,7 @@ section: changelog
 ---
 # Changelog
 
+* Formats: ODT (OpenDocument Text) books with headings, lists, tables, footnotes and pictures
 * Library: option to scan library folders at startup, adding new books and removing deleted ones
 * Library: new Want to Read shelf with its own tab, book menu actions, sync and widgets
 * Library: the books panel on top can show free books, Reading Now, Recent, Favorites, Unread, Read or a tag; option to hide it and to show book covers in the top bar
