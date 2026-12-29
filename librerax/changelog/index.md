@@ -5,6 +5,9 @@ section: changelog
 ---
 # Changelog
 
+* Library: optional "No tags" tab with all books that have no tags (Settings → Library tabs)
+* Status bar: option to show the book title at the top of the page
+* PDF/DjVu reflow: right-to-left text (Hebrew, Arabic) when Orientation is set to RTL
 * Formats: ODT (OpenDocument Text) books with headings, lists, tables, footnotes and pictures
 * Library: option to scan library folders at startup, adding new books and removing deleted ones
 * Library: new Want to Read shelf with its own tab, book menu actions, sync and widgets
